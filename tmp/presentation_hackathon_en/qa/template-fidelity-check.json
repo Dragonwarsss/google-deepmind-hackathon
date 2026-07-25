@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "checkedAt": "2026-07-25T15:40:03.991Z",
+  "workspace": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en",
+  "finalPptx": "/Users/mehdi/Documents/Google Deepmind/Local_Knowledge_Search_Hackathon_EN.pptx",
+  "starterPptx": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter.pptx",
+  "mapPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-frame-map.json",
+  "starterLayoutDir": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout",
+  "finalLayoutDir": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/final-layout",
+  "editDir": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en",
+  "issueCount": 0,
+  "issues": []
+}
