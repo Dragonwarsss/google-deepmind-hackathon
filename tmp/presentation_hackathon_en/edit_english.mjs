@@ -86,7 +86,7 @@ const translations = [
         "Two branches, the same filters, one stable source-oriented list.",
       "text-220-286": "Exact term\nproper nouns\nbusiness jargon",
       "text-68-436": "SEMANTIC",
-      "text-220-458": "Nearby meaning\nmultilingual\nrephrasing",
+      "text-220-458": "Multilingual\nmeaning",
       "text-580-436": "reciprocal ranks",
       "text-964-350": "RESULTS",
       "text-964-430": "best chunk\n+ supporting refs",
@@ -166,21 +166,21 @@ const translations = [
   },
   {
     shapes: {
-      "slide-10-title": "After the hackathon: industrialize the promise.",
+      "slide-10-title": "After the hackathon: ship the promise.",
       "text-42-130":
         "The ledger clearly separates what is ready, what needs packaging, and what remains an extension.",
       "text-42-342": "01 · TODAY",
-      "text-42-394": "End-to-end demo",
+      "text-42-394": "Working demo",
       "text-42-492":
-        "Indexing, hybrid retrieval, REST, MCP, macOS overlay, and local voice.",
+        "Indexing, hybrid search, REST, MCP, macOS overlay, and on-device voice.",
       "text-452-342": "02 · NEXT STEP",
-      "text-452-394": "Production packaging",
+      "text-452-394": "Ship-ready package",
       "text-452-492":
-        "launchd, signing, notarization, installation, and update lifecycle.",
+        "launchd lifecycle, signing, notarization, installer, and updates.",
       "text-862-342": "03 · EXTENSIONS",
-      "text-862-394": "More knowledge",
+      "text-862-394": "More sources",
       "text-862-492":
-        "OCR, web pages, browser extension, and explicit new connectors.",
+        "OCR, web pages, browser extension, and opt-in connectors.",
     },
     notes:
       "Present the roadmap as an industrialization sequence, not as capabilities that are already shipped.\n\n[Sources]\n- AGENTS.md §11 — Deferred: launchd packaging, signing/notarization, OCR, web ingestion, browser extension/UI\n[/Sources]",

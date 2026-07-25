@@ -722,8 +722,8 @@
         78
       ],
       "geometry": "rect",
-      "text": "Nearby meaning\nmultilingual\nrephrasing",
-      "textPreview": "Nearby meaning | multilingual | rephrasing",
+      "text": "Multilingual\nmeaning",
+      "textPreview": "Multilingual | meaning",
       "resolvedFontSize": 24,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -740,30 +740,22 @@
         }
       },
       "textLayout": {
-        "lineCount": 4,
+        "lineCount": 2,
         "lines": [
           {
             "index": 1,
-            "text": "Nearby"
+            "text": "Multilingual"
           },
           {
             "index": 2,
             "text": "meaning"
-          },
-          {
-            "index": 3,
-            "text": "multilingual"
-          },
-          {
-            "index": 4,
-            "text": "rephrasing"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Nearby meaning",
+          "text": "Multilingual",
           "resolvedTextStyle": {
             "fontSize": 21,
             "typeface": "Helvetica Neue",
@@ -773,7 +765,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "Nearby meaning",
+              "text": "Multilingual",
               "fontSize": 21,
               "typeface": "Helvetica Neue",
               "color": "#5E6472"
@@ -784,7 +776,7 @@
         },
         {
           "index": 2,
-          "text": "multilingual",
+          "text": "meaning",
           "resolvedTextStyle": {
             "fontSize": 21,
             "typeface": "Helvetica Neue",
@@ -794,28 +786,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "multilingual",
-              "fontSize": 21,
-              "typeface": "Helvetica Neue",
-              "color": "#5E6472"
-            }
-          ],
-          "bulletCharacter": "",
-          "marginLeft": 0
-        },
-        {
-          "index": 3,
-          "text": "rephrasing",
-          "resolvedTextStyle": {
-            "fontSize": 21,
-            "typeface": "Helvetica Neue",
-            "color": "#5E6472",
-            "alignment": "left"
-          },
-          "runs": [
-            {
-              "index": 1,
-              "text": "rephrasing",
+              "text": "meaning",
               "fontSize": 21,
               "typeface": "Helvetica Neue",
               "color": "#5E6472"

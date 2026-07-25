@@ -85,8 +85,8 @@
         100
       ],
       "geometry": "rect",
-      "text": "After the hackathon: industrialize the promise.",
-      "textPreview": "After the hackathon: industrialize the promise.",
+      "text": "After the hackathon: ship the promise.",
+      "textPreview": "After the hackathon: ship the promise.",
       "resolvedFontSize": 24,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -107,14 +107,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "After the hackathon: industrialize the promise."
+            "text": "After the hackathon: ship the promise."
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "After the hackathon: industrialize the promise.",
+          "text": "After the hackathon: ship the promise.",
           "resolvedTextStyle": {
             "fontSize": 48,
             "typeface": "Helvetica Neue",
@@ -125,7 +125,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "After the hackathon: industrialize the promise.",
+              "text": "After the hackathon: ship the promise.",
               "fontSize": 48,
               "typeface": "Helvetica Neue",
               "color": "#0B0D12",
@@ -318,8 +318,8 @@
         82
       ],
       "geometry": "rect",
-      "text": "End-to-end demo",
-      "textPreview": "End-to-end demo",
+      "text": "Working demo",
+      "textPreview": "Working demo",
       "resolvedFontSize": 24,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -340,14 +340,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "End-to-end demo"
+            "text": "Working demo"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "End-to-end demo",
+          "text": "Working demo",
           "resolvedTextStyle": {
             "fontSize": 31,
             "typeface": "Helvetica Neue",
@@ -358,7 +358,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "End-to-end demo",
+              "text": "Working demo",
               "fontSize": 31,
               "typeface": "Helvetica Neue",
               "color": "#0B0D12",
@@ -385,8 +385,8 @@
         98
       ],
       "geometry": "rect",
-      "text": "Indexing, hybrid retrieval, REST, MCP, macOS overlay, and local voice.",
-      "textPreview": "Indexing, hybrid retrieval, REST, MCP, macOS overlay, and local voice.",
+      "text": "Indexing, hybrid search, REST, MCP, macOS overlay, and on-device voice.",
+      "textPreview": "Indexing, hybrid search, REST, MCP, macOS overlay, and on-device voice.",
       "resolvedFontSize": 24,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -407,22 +407,22 @@
         "lines": [
           {
             "index": 1,
-            "text": "Indexing, hybrid retrieval, REST,"
+            "text": "Indexing, hybrid search, REST,"
           },
           {
             "index": 2,
-            "text": "MCP, macOS overlay, and local"
+            "text": "MCP, macOS overlay, and"
           },
           {
             "index": 3,
-            "text": "voice."
+            "text": "on-device voice."
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Indexing, hybrid retrieval, REST, MCP, macOS overlay, and local voice.",
+          "text": "Indexing, hybrid search, REST, MCP, macOS overlay, and on-device voice.",
           "resolvedTextStyle": {
             "fontSize": 21,
             "typeface": "Helvetica Neue",
@@ -432,7 +432,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "Indexing, hybrid retrieval, REST, MCP, macOS overlay, and local voice.",
+              "text": "Indexing, hybrid search, REST, MCP, macOS overlay, and on-device voice.",
               "fontSize": 21,
               "typeface": "Helvetica Neue",
               "color": "#5E6472"
@@ -542,8 +542,8 @@
         82
       ],
       "geometry": "rect",
-      "text": "Production packaging",
-      "textPreview": "Production packaging",
+      "text": "Ship-ready package",
+      "textPreview": "Ship-ready package",
       "resolvedFontSize": 24,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -560,22 +560,18 @@
         }
       },
       "textLayout": {
-        "lineCount": 2,
+        "lineCount": 1,
         "lines": [
           {
             "index": 1,
-            "text": "Production"
-          },
-          {
-            "index": 2,
-            "text": "packaging"
+            "text": "Ship-ready package"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "Production packaging",
+          "text": "Ship-ready package",
           "resolvedTextStyle": {
             "fontSize": 31,
             "typeface": "Helvetica Neue",
@@ -586,7 +582,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "Production packaging",
+              "text": "Ship-ready package",
               "fontSize": 31,
               "typeface": "Helvetica Neue",
               "color": "#0B0D12",
@@ -613,8 +609,8 @@
         98
       ],
       "geometry": "rect",
-      "text": "launchd, signing, notarization, installation, and update lifecycle.",
-      "textPreview": "launchd, signing, notarization, installation, and update lifecycle.",
+      "text": "launchd lifecycle, signing, notarization, installer, and updates.",
+      "textPreview": "launchd lifecycle, signing, notarization, installer, and updates.",
       "resolvedFontSize": 24,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -635,22 +631,22 @@
         "lines": [
           {
             "index": 1,
-            "text": "launchd, signing, notarization,"
+            "text": "launchd lifecycle, signing,"
           },
           {
             "index": 2,
-            "text": "installation, and update"
+            "text": "notarization, installer, and"
           },
           {
             "index": 3,
-            "text": "lifecycle."
+            "text": "updates."
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "launchd, signing, notarization, installation, and update lifecycle.",
+          "text": "launchd lifecycle, signing, notarization, installer, and updates.",
           "resolvedTextStyle": {
             "fontSize": 21,
             "typeface": "Helvetica Neue",
@@ -660,7 +656,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "launchd, signing, notarization, installation, and update lifecycle.",
+              "text": "launchd lifecycle, signing, notarization, installer, and updates.",
               "fontSize": 21,
               "typeface": "Helvetica Neue",
               "color": "#5E6472"
@@ -770,8 +766,8 @@
         82
       ],
       "geometry": "rect",
-      "text": "More knowledge",
-      "textPreview": "More knowledge",
+      "text": "More sources",
+      "textPreview": "More sources",
       "resolvedFontSize": 24,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -792,14 +788,14 @@
         "lines": [
           {
             "index": 1,
-            "text": "More knowledge"
+            "text": "More sources"
           }
         ]
       },
       "paragraphs": [
         {
           "index": 1,
-          "text": "More knowledge",
+          "text": "More sources",
           "resolvedTextStyle": {
             "fontSize": 31,
             "typeface": "Helvetica Neue",
@@ -810,7 +806,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "More knowledge",
+              "text": "More sources",
               "fontSize": 31,
               "typeface": "Helvetica Neue",
               "color": "#0B0D12",
@@ -837,8 +833,8 @@
         98
       ],
       "geometry": "rect",
-      "text": "OCR, web pages, browser extension, and explicit new connectors.",
-      "textPreview": "OCR, web pages, browser extension, and explicit new connectors.",
+      "text": "OCR, web pages, browser extension, and opt-in connectors.",
+      "textPreview": "OCR, web pages, browser extension, and opt-in connectors.",
       "resolvedFontSize": 24,
       "resolvedTextStyle": {
         "anchor": 1,
@@ -863,7 +859,7 @@
           },
           {
             "index": 2,
-            "text": "extension, and explicit new"
+            "text": "extension, and opt-in"
           },
           {
             "index": 3,
@@ -874,7 +870,7 @@
       "paragraphs": [
         {
           "index": 1,
-          "text": "OCR, web pages, browser extension, and explicit new connectors.",
+          "text": "OCR, web pages, browser extension, and opt-in connectors.",
           "resolvedTextStyle": {
             "fontSize": 21,
             "typeface": "Helvetica Neue",
@@ -884,7 +880,7 @@
           "runs": [
             {
               "index": 1,
-              "text": "OCR, web pages, browser extension, and explicit new connectors.",
+              "text": "OCR, web pages, browser extension, and opt-in connectors.",
               "fontSize": 21,
               "typeface": "Helvetica Neue",
               "color": "#5E6472"

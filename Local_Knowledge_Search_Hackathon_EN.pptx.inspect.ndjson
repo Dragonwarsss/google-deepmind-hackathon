@@ -1,4 +1,4 @@
-{"kind":"deck","id":"pr/mm3rkb","name":"Deck"}
+{"kind":"deck","id":"pr/3d33pi","name":"Deck"}
 {"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"Master","type":"master"}
 {"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"Title Slide","type":"title"}
 {"kind":"slide","id":"sl/y90nupkv","slide":1,"title":"HACKATHON · 2026","textShapes":3}
@@ -92,7 +92,7 @@
 {"kind":"textbox","id":"sh/ahkvi1cb","slide":5,"name":"text-220-286","text":"Exact term\nproper nouns\nbusiness jargon","textPreview":"Exact term | proper nouns | business jargon","textChars":39,"textLines":3,"bbox":[220,286,160,78]}
 {"kind":"textbox","id":"sh/v2twb6dw","slide":5,"name":"text-68-436","text":"SEMANTIC","textPreview":"SEMANTIC","textChars":8,"textLines":1,"bbox":[68,436,140,22]}
 {"kind":"textbox","id":"sh/k7mxovud","slide":5,"name":"text-68-474","text":"kNN","textPreview":"kNN","textChars":3,"textLines":1,"bbox":[68,474,135,42]}
-{"kind":"textbox","id":"sh/58vehgvy","slide":5,"name":"text-220-458","text":"Nearby meaning\nmultilingual\nrephrasing","textPreview":"Nearby meaning | multilingual | rephrasing","textChars":38,"textLines":3,"bbox":[220,458,160,78]}
+{"kind":"textbox","id":"sh/58vehgvy","slide":5,"name":"text-220-458","text":"Multilingual\nmeaning","textPreview":"Multilingual | meaning","textChars":20,"textLines":2,"bbox":[220,458,160,78]}
 {"kind":"textbox","id":"sh/i54fmlc7","slide":5,"name":"text-580-350","text":"FUSION","textPreview":"FUSION","textChars":6,"textLines":1,"bbox":[580,350,100,22]}
 {"kind":"textbox","id":"sh/j6dwfqds","slide":5,"name":"text-580-382","text":"RRF","textPreview":"RRF","textChars":3,"textLines":1,"bbox":[580,382,100,46]}
 {"kind":"textbox","id":"sh/sb6xsvu9","slide":5,"name":"text-580-436","text":"reciprocal ranks","textPreview":"reciprocal ranks","textChars":16,"textLines":1,"bbox":[580,436,200,28]}
@@ -174,22 +174,22 @@
 {"kind":"textbox","id":"sh/do3id4fy","slide":9,"name":"slide-9-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
 {"kind":"textbox","id":"sh/qlcjipgn","slide":9,"name":"slide-9-footer-number","text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
 {"kind":"notes","id":"nt/udsvah03","slide":9,"text":"Summarize the differentiation without repeating the feature list: structural privacy, product consistency, and a dual people-agent channel.\n\n[Sources]\n- AGENTS.md §7.3 — stable shared ranking\n- AGENTS.md §8 — REST/MCP/macOS interfaces\n- AGENTS.md §9 — on-device privacy constraints\n[/Sources]"}
-{"kind":"slide","id":"sl/m90b6t0r","slide":10,"title":"After the hackathon: industrialize the promise.","textShapes":13}
-{"kind":"textbox","id":"sh/ozitcv29","slide":10,"name":"slide-10-title","text":"After the hackathon: industrialize the promise.","textPreview":"After the hackathon: industrialize the promise.","textChars":47,"textLines":1,"bbox":[42,34,1196,100]}
+{"kind":"slide","id":"sl/m90b6t0r","slide":10,"title":"After the hackathon: ship the promise.","textShapes":13}
+{"kind":"textbox","id":"sh/ozitcv29","slide":10,"name":"slide-10-title","text":"After the hackathon: ship the promise.","textPreview":"After the hackathon: ship the promise.","textChars":38,"textLines":1,"bbox":[42,34,1196,100]}
 {"kind":"textbox","id":"sh/xc3mho32","slide":10,"name":"text-42-130","text":"The ledger clearly separates what is ready, what needs packaging, and what remains an extension.","textPreview":"The ledger clearly separates what is ready, what needs packaging, and what remains an extension.","textChars":96,"textLines":1,"bbox":[42,130,1100,50]}
 {"kind":"shape","id":"sh/atwbelcn","slide":10,"name":"roadmap-line","bbox":[42,309,1110,0.01]}
 {"kind":"shape","id":"sh/zelojyl8","slide":10,"name":"stage-01-dot","bbox":[42,302,14,14]}
 {"kind":"textbox","id":"sh/ydcnatkn","slide":10,"name":"text-42-342","text":"01 · TODAY","textPreview":"01 · TODAY","textChars":10,"textLines":1,"bbox":[42,342,300,34]}
-{"kind":"textbox","id":"sh/l036l83y","slide":10,"name":"text-42-394","text":"End-to-end demo","textPreview":"End-to-end demo","textChars":15,"textLines":1,"bbox":[42,394,326,82]}
-{"kind":"textbox","id":"sh/kzu5c32t","slide":10,"name":"text-42-492","text":"Indexing, hybrid retrieval, REST, MCP, macOS overlay, and local voice.","textPreview":"Indexing, hybrid retrieval, REST, MCP, macOS overlay, and local voice.","textChars":70,"textLines":1,"bbox":[42,492,326,98]}
+{"kind":"textbox","id":"sh/l036l83y","slide":10,"name":"text-42-394","text":"Working demo","textPreview":"Working demo","textChars":12,"textLines":1,"bbox":[42,394,326,82]}
+{"kind":"textbox","id":"sh/kzu5c32t","slide":10,"name":"text-42-492","text":"Indexing, hybrid search, REST, MCP, macOS overlay, and on-device voice.","textPreview":"Indexing, hybrid search, REST, MCP, macOS overlay, and on-device voice.","textChars":71,"textLines":1,"bbox":[42,492,326,98]}
 {"kind":"shape","id":"sh/725onyl4","slide":10,"name":"stage-02-dot","bbox":[452,302,14,14]}
 {"kind":"textbox","id":"sh/m1cnetkj","slide":10,"name":"text-452-342","text":"02 · NEXT STEP","textPreview":"02 · NEXT STEP","textChars":14,"textLines":1,"bbox":[452,342,300,34]}
-{"kind":"textbox","id":"sh/s7yt4b21","slide":10,"name":"text-452-394","text":"Production packaging","textPreview":"Production packaging","textChars":20,"textLines":1,"bbox":[452,394,326,82]}
-{"kind":"textbox","id":"sh/d87uxg3m","slide":10,"name":"text-452-492","text":"launchd, signing, notarization, installation, and update lifecycle.","textPreview":"launchd, signing, notarization, installation, and update lifecycle.","textChars":67,"textLines":1,"bbox":[452,492,326,98]}
+{"kind":"textbox","id":"sh/s7yt4b21","slide":10,"name":"text-452-394","text":"Ship-ready package","textPreview":"Ship-ready package","textChars":18,"textLines":1,"bbox":[452,394,326,82]}
+{"kind":"textbox","id":"sh/d87uxg3m","slide":10,"name":"text-452-492","text":"launchd lifecycle, signing, notarization, installer, and updates.","textPreview":"launchd lifecycle, signing, notarization, installer, and updates.","textChars":65,"textLines":1,"bbox":[452,492,326,98]}
 {"kind":"shape","id":"sh/q5gb21kb","slide":10,"name":"stage-03-dot","bbox":[862,302,14,14]}
 {"kind":"textbox","id":"sh/r6pcv6lw","slide":10,"name":"text-862-342","text":"03 · EXTENSIONS","textPreview":"03 · EXTENSIONS","textChars":15,"textLines":1,"bbox":[862,342,300,34]}
-{"kind":"textbox","id":"sh/0bit8b2d","slide":10,"name":"text-862-394","text":"More knowledge","textPreview":"More knowledge","textChars":14,"textLines":1,"bbox":[862,394,326,82]}
-{"kind":"textbox","id":"sh/1cru1g3y","slide":10,"name":"text-862-492","text":"OCR, web pages, browser extension, and explicit new connectors.","textPreview":"OCR, web pages, browser extension, and explicit new connectors.","textChars":63,"textLines":1,"bbox":[862,492,326,98]}
+{"kind":"textbox","id":"sh/0bit8b2d","slide":10,"name":"text-862-394","text":"More sources","textPreview":"More sources","textChars":12,"textLines":1,"bbox":[862,394,326,82]}
+{"kind":"textbox","id":"sh/1cru1g3y","slide":10,"name":"text-862-492","text":"OCR, web pages, browser extension, and opt-in connectors.","textPreview":"OCR, web pages, browser extension, and opt-in connectors.","textChars":57,"textLines":1,"bbox":[862,492,326,98]}
 {"kind":"textbox","id":"sh/e9gb61k7","slide":10,"name":"slide-10-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
 {"kind":"textbox","id":"sh/fapcz6ls","slide":10,"name":"slide-10-footer-number","text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
 {"kind":"notes","id":"nt/m90b6t0r","slide":10,"text":"Present the roadmap as an industrialization sequence, not as capabilities that are already shipped.\n\n[Sources]\n- AGENTS.md §11 — Deferred: launchd packaging, signing/notarization, OCR, web ingestion, browser extension/UI\n[/Sources]"}
