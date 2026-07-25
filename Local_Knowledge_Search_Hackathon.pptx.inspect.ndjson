@@ -1,0 +1,202 @@
+{"kind":"deck","id":"pr/hmaz9s","name":"Deck"}
+{"kind":"layout","layoutId":"9fb1afba-a897-4e4a-a625-40da392e326d","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"ff675f09-4c63-446a-9a86-78d14fee4d61","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/b3jrcn","slide":1,"title":"HACKATHON · 2026","textShapes":3}
+{"kind":"textbox","id":"sh/jqxgfypk","slide":1,"name":"text-54-46","text":"HACKATHON · 2026","textPreview":"HACKATHON · 2026","textChars":16,"textLines":1,"bbox":[54,46,280,28]}
+{"kind":"textbox","id":"sh/ypofmt8z","slide":1,"name":"cover-title","text":"Local\nKnowledge\nSearch","textPreview":"Local | Knowledge | Search","textChars":22,"textLines":3,"bbox":[54,164,525,292]}
+{"kind":"textbox","id":"sh/twzyl87m","slide":1,"name":"cover-subtitle","text":"Toute votre connaissance, trouvable.\nRien ne quitte le Mac.","textPreview":"Toute votre connaissance, trouvable. | Rien ne quitte le Mac.","textChars":59,"textLines":2,"bbox":[58,500,510,88]}
+{"kind":"shape","id":"sh/svqhs3q1","slide":1,"name":"cover-accent","bbox":[56,616,170,0.01]}
+{"kind":"image","id":"im/t07itkf2","slide":1,"name":"","geometry":"rect","alt":"Illustration conceptuelle de documents locaux orbitant autour d’une recherche, sur un bureau contenu dans le Mac","bbox":[0,0,1280,720]}
+{"kind":"notes","id":"nt/b3jrcn","slide":1,"text":"Ouvrir sur une promesse simple : retrouver instantanément ce que l’on sait déjà, sans céder ses données.\n\n[Sources]\n- README.md — product summary and local-first guarantee\n- AGENTS.md §1 — product mission and scope\n- Hero illustration generated with OpenAI image generation; prompt recorded in tmp/presentation_hackathon/source-notes.txt\n[/Sources]"}
+{"kind":"slide","id":"sl/z36bbb","slide":2,"title":"Les bonnes réponses sont déjà sur le Mac.","textShapes":13}
+{"kind":"textbox","id":"sh/z2p47ulg","slide":2,"name":"slide-2-title","text":"Les bonnes réponses sont déjà sur le Mac.","textPreview":"Les bonnes réponses sont déjà sur le Mac.","textChars":41,"textLines":1,"bbox":[42,34,1196,72]}
+{"kind":"textbox","id":"sh/k3y5gzm1","slide":2,"name":"text-42-142","text":"Le vrai problème n’est pas le manque d’information.\nC’est l’accès au bon fragment, au bon moment.","textPreview":"Le vrai problème n’est pas le manque d’information. | C’est l’accès au bon fragment, au bon moment.","textChars":97,"textLines":2,"bbox":[42,142,950,110]}
+{"kind":"shape","id":"sh/l47m9k36","slide":2,"name":"problem-1","bbox":[42,346,376,280]}
+{"kind":"textbox","id":"sh/adw3a54j","slide":2,"name":"text-70-372","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[70,372,70,28]}
+{"kind":"textbox","id":"sh/be543al4","slide":2,"name":"text-70-426","text":"DISPERSÉE","textPreview":"DISPERSÉE","textChars":9,"textLines":1,"bbox":[70,426,320,34]}
+{"kind":"textbox","id":"sh/czelcfmp","slide":2,"name":"text-70-480","text":"PDF, notes, Markdown et présentations vivent dans des dossiers séparés.","textPreview":"PDF, notes, Markdown et présentations vivent dans des dossiers séparés.","textChars":71,"textLines":1,"bbox":[70,480,315,105]}
+{"kind":"shape","id":"sh/x0nm5k3a","slide":2,"name":"problem-2","bbox":[452,346,376,280]}
+{"kind":"textbox","id":"sh/u90nm943","slide":2,"name":"text-480-372","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[480,372,70,28]}
+{"kind":"textbox","id":"sh/vu94felo","slide":2,"name":"text-480-426","text":"SENSIBLE","textPreview":"SENSIBLE","textChars":8,"textLines":1,"bbox":[480,426,320,34]}
+{"kind":"textbox","id":"sh/bedkbyhc","slide":2,"name":"text-480-480","text":"Le contexte personnel et professionnel ne devrait pas partir vers un cloud.","textPreview":"Le contexte personnel et professionnel ne devrait pas partir vers un cloud.","textChars":75,"textLines":1,"bbox":[480,480,315,105]}
+{"kind":"shape","id":"sh/ad4j2t0r","slide":2,"name":"problem-3","bbox":[862,346,376,280]}
+{"kind":"textbox","id":"sh/xgv2d8zi","slide":2,"name":"text-890-372","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[890,372,70,28]}
+{"kind":"textbox","id":"sh/cfm143ix","slide":2,"name":"text-890-426","text":"INVISIBLE","textPreview":"INVISIBLE","textChars":9,"textLines":1,"bbox":[890,426,320,34]}
+{"kind":"textbox","id":"sh/zidkfyho","slide":2,"name":"text-890-480","text":"Les agents locaux ne peuvent agir que si les sources sont trouvables et traçables.","textPreview":"Les agents locaux ne peuvent agir que si les sources sont trouvables et traçables.","textChars":82,"textLines":1,"bbox":[890,480,315,105]}
+{"kind":"textbox","id":"sh/yh4j6t03","slide":2,"name":"slide-2-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
+{"kind":"textbox","id":"sh/l4f2h8zu","slide":2,"name":"slide-2-footer-number","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
+{"kind":"notes","id":"nt/z36bbb","slide":2,"text":"Poser la tension : le produit ne crée pas une nouvelle base documentaire, il rend la base existante immédiatement exploitable.\n\n[Sources]\n- AGENTS.md §1 — supported local file scope\n- AGENTS.md §9 — privacy, security, and operational safeguards\n[/Sources]"}
+{"kind":"slide","id":"sl/rzz5yx","slide":3,"title":"Une recherche, du raccourci au fichier source.","textShapes":13}
+{"kind":"textbox","id":"sh/6lgru1kr","slide":3,"name":"slide-3-title","text":"Une recherche, du raccourci au fichier source.","textPreview":"Une recherche, du raccourci au fichier source.","textChars":46,"textLines":1,"bbox":[42,34,1196,100]}
+{"kind":"textbox","id":"sh/to7qpgj2","slide":3,"name":"text-42-128","text":"Même geste pour une requête clavier ou vocale. Même service pour classer et ouvrir.","textPreview":"Même geste pour une requête clavier ou vocale. Même service pour classer et ouvrir.","textChars":83,"textLines":1,"bbox":[42,128,1040,48]}
+{"kind":"shape","id":"sh/8ny9wb2x","slide":3,"name":"demo-flow-line","bbox":[42,309,1110,0.01]}
+{"kind":"shape","id":"sh/jy58j610","slide":3,"name":"stage-01-dot","bbox":[42,302,14,14]}
+{"kind":"textbox","id":"sh/yxwrq1kf","slide":3,"name":"text-42-342","text":"01 · DÉCLENCHER","textPreview":"01 · DÉCLENCHER","textChars":15,"textLines":1,"bbox":[42,342,300,34]}
+{"kind":"textbox","id":"sh/lk7qlgj6","slide":3,"name":"text-42-394","text":"⌃⌥K","textPreview":"⌃⌥K","textChars":3,"textLines":1,"bbox":[42,394,326,82]}
+{"kind":"textbox","id":"sh/kzy9sb2l","slide":3,"name":"text-42-492","text":"Le panneau Spotlight apparaît sur l’écran actif.","textPreview":"Le panneau Spotlight apparaît sur l’écran actif.","textChars":48,"textLines":1,"bbox":[42,492,326,98]}
+{"kind":"shape","id":"sh/3u9svq1k","slide":3,"name":"stage-02-dot","bbox":[452,302,14,14]}
+{"kind":"textbox","id":"sh/it0r2lkz","slide":3,"name":"text-452-342","text":"02 · CHERCHER","textPreview":"02 · CHERCHER","textChars":13,"textLines":1,"bbox":[452,342,300,34]}
+{"kind":"textbox","id":"sh/4zapw3ah","slide":3,"name":"text-452-394","text":"Écrire ou parler","textPreview":"Écrire ou parler","textChars":16,"textLines":1,"bbox":[452,394,326,82]}
+{"kind":"textbox","id":"sh/50j658b2","slide":3,"name":"text-452-492","text":"Résultats top-10, annulation des requêtes obsolètes.","textPreview":"Résultats top-10, annulation des requêtes obsolètes.","textChars":52,"textLines":1,"bbox":[452,492,326,98]}
+{"kind":"shape","id":"sh/ixs7utsr","slide":3,"name":"stage-03-dot","bbox":[862,302,14,14]}
+{"kind":"textbox","id":"sh/jy1o3ytc","slide":3,"name":"text-862-342","text":"03 · AGIR","textPreview":"03 · AGIR","textChars":9,"textLines":1,"bbox":[862,342,300,34]}
+{"kind":"textbox","id":"sh/wvapsjal","slide":3,"name":"text-862-394","text":"Ouvrir la source","textPreview":"Ouvrir la source","textChars":16,"textLines":1,"bbox":[862,394,326,82]}
+{"kind":"textbox","id":"sh/hwj61ob6","slide":3,"name":"text-862-492","text":"Seul le source_id traverse l’API.\nLe chemin est revalidé côté serveur.","textPreview":"Seul le source_id traverse l’API. | Le chemin est revalidé côté serveur.","textChars":70,"textLines":2,"bbox":[862,492,326,98]}
+{"kind":"textbox","id":"sh/ut87qtsf","slide":3,"name":"slide-3-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
+{"kind":"textbox","id":"sh/vuhozyt0","slide":3,"name":"slide-3-footer-number","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
+{"kind":"notes","id":"nt/rzz5yx","slide":3,"text":"Démontrer les trois gestes en moins d’une minute. Insister sur le fait qu’aucun chemin arbitraire n’est envoyé par le client.\n\n[Sources]\n- README.md — native macOS app and shortcut behavior\n- AGENTS.md §8.3 — Spotlight overlay, voice input, source_id opening\n[/Sources]"}
+{"kind":"slide","id":"sl/5yeazf","slide":4,"title":"La pile technique rend la démo simple.","textShapes":21}
+{"kind":"textbox","id":"sh/ul43ihgz","slide":4,"name":"slide-4-title","text":"La pile technique rend la démo simple.","textPreview":"La pile technique rend la démo simple.","textChars":38,"textLines":1,"bbox":[42,34,1196,100]}
+{"kind":"textbox","id":"sh/hov2twzq","slide":4,"name":"text-42-124","text":"Un pipeline local, versionné et reconstruisible. Les fichiers originaux restent la seule source de vérité.","textPreview":"Un pipeline local, versionné et reconstruisible. Les fichiers originaux restent la seule source de vérité.","textChars":106,"textLines":1,"bbox":[42,124,1140,52]}
+{"kind":"shape","id":"sh/wnmlkry5","slide":4,"name":"architecture-node-1","bbox":[42,258,196,218]}
+{"kind":"shape","id":"sh/7ytkn2ho","slide":4,"name":"architecture-node-2","bbox":[284,258,196,218]}
+{"kind":"shape","id":"sh/mxk3exg3","slide":4,"name":"architecture-node-3","bbox":[526,258,196,218]}
+{"kind":"shape","id":"sh/9kv2pczu","slide":4,"name":"architecture-node-4","bbox":[768,258,196,218]}
+{"kind":"shape","id":"sh/8z2lg7y9","slide":4,"name":"architecture-node-5","bbox":[1010,258,196,218]}
+{"kind":"shape","id":"sh/rux4z6hs","slide":4,"bbox":[238,367,46,0]}
+{"kind":"shape","id":"sh/6to3q1g7","slide":4,"bbox":[480,367,46,0]}
+{"kind":"shape","id":"sh/w3i9kjep","slide":4,"bbox":[722,367,46,0]}
+{"kind":"shape","id":"sh/x4radofa","slide":4,"bbox":[964,367,46,0]}
+{"kind":"textbox","id":"sh/a10ri9wz","slide":4,"name":"text-60-274","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[60,274,50,24]}
+{"kind":"textbox","id":"sh/b29sbexk","slide":4,"name":"text-60-312","text":"Dossiers\napprouvés","textPreview":"Dossiers | approuvés","textChars":18,"textLines":2,"bbox":[60,312,160,62]}
+{"kind":"textbox","id":"sh/ozy9gzyt","slide":4,"name":"text-60-400","text":"Consentement\n+ FSEvents","textPreview":"Consentement | + FSEvents","textChars":23,"textLines":2,"bbox":[60,400,162,54]}
+{"kind":"textbox","id":"sh/907a94fe","slide":4,"name":"text-302-274","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[302,274,50,24]}
+{"kind":"textbox","id":"sh/mdgre9gn","slide":4,"name":"text-302-312","text":"Extraire\n+ chunker","textPreview":"Extraire | + chunker","textChars":18,"textLines":2,"bbox":[302,312,160,62]}
+{"kind":"textbox","id":"sh/nyps7ux8","slide":4,"name":"text-302-400","text":"PDF · TXT\nMD · PPTX","textPreview":"PDF · TXT | MD · PPTX","textChars":19,"textLines":2,"bbox":[302,400,162,54]}
+{"kind":"textbox","id":"sh/0by9czyx","slide":4,"name":"text-544-274","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[544,274,50,24]}
+{"kind":"textbox","id":"sh/1c7a54f2","slide":4,"name":"text-544-312","text":"Indexer\nlocalement","textPreview":"Indexer | localement","textChars":18,"textLines":2,"bbox":[544,312,160,62]}
+{"kind":"textbox","id":"sh/hszq9g76","slide":4,"name":"text-544-400","text":"SQLite · ES\nOllama local","textPreview":"SQLite · ES | Ollama local","textChars":24,"textLines":2,"bbox":[544,400,162,54]}
+{"kind":"textbox","id":"sh/grqpgvql","slide":4,"name":"text-786-274","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[786,274,50,24]}
+{"kind":"textbox","id":"sh/f6h87qp0","slide":4,"name":"text-786-312","text":"Fusionner\nles rangs","textPreview":"Fusionner | les rangs","textChars":19,"textLines":2,"bbox":[786,312,160,62]}
+{"kind":"textbox","id":"sh/u587el8f","slide":4,"name":"text-786-400","text":"BM25 + kNN\n→ RRF","textPreview":"BM25 + kNN | → RRF","textChars":16,"textLines":2,"bbox":[786,400,162,54]}
+{"kind":"textbox","id":"sh/t4fq5g7u","slide":4,"name":"text-1028-274","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1028,274,50,24]}
+{"kind":"textbox","id":"sh/s36pcbq9","slide":4,"name":"text-1028-312","text":"Servir\nle résultat","textPreview":"Servir | le résultat","textChars":18,"textLines":2,"bbox":[1028,312,160,62]}
+{"kind":"textbox","id":"sh/72x836p4","slide":4,"name":"text-1028-400","text":"SwiftUI\nREST · MCP","textPreview":"SwiftUI | REST · MCP","textChars":18,"textLines":2,"bbox":[1028,400,162,54]}
+{"kind":"textbox","id":"sh/61o7a18j","slide":4,"name":"text-42-524","text":"BOUCLE DE CONFIANCE","textPreview":"BOUCLE DE CONFIANCE","textChars":19,"textLines":1,"bbox":[42,524,240,26]}
+{"kind":"textbox","id":"sh/d0jqh07e","slide":4,"name":"text-300-518","text":"loopback uniquement  ·  secrets dans Keychain  ·  index dérivés et reconstruisibles","textPreview":"loopback uniquement  ·  secrets dans Keychain  ·  index dérivés et reconstruisibles","textChars":83,"textLines":1,"bbox":[300,518,900,42]}
+{"kind":"textbox","id":"sh/cza9ofqt","slide":4,"name":"slide-4-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
+{"kind":"textbox","id":"sh/a5kn2xob","slide":4,"name":"slide-4-footer-number","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
+{"kind":"notes","id":"nt/5yeazf","slide":4,"text":"Présenter l’architecture de gauche à droite. Le point clé : REST, MCP et l’interface native partagent le même service applicatif de recherche.\n\n[Sources]\n- AGENTS.md §3 — architecture and dependency direction\n- AGENTS.md §3.2 — runtime components\n- AGENTS.md §7.3 — hybrid ranking\n[/Sources]"}
+{"kind":"slide","id":"sl/c9ozks","slide":5,"title":"BM25 + kNN : le mot exact et l’idée juste.","textShapes":17}
+{"kind":"textbox","id":"sh/n6p8fmtw","slide":5,"name":"slide-5-title","text":"BM25 + kNN : le mot exact et l’idée juste.","textPreview":"BM25 + kNN : le mot exact et l’idée juste.","textChars":42,"textLines":1,"bbox":[42,34,1196,100]}
+{"kind":"textbox","id":"sh/87yporuh","slide":5,"name":"text-42-126","text":"Deux branches, les mêmes filtres, une seule liste stable orientée source.","textPreview":"Deux branches, les mêmes filtres, une seule liste stable orientée source.","textChars":73,"textLines":1,"bbox":[42,126,1000,44]}
+{"kind":"shape","id":"sh/9s7qhwb2","slide":5,"name":"bm25-node","bbox":[42,244,360,140]}
+{"kind":"shape","id":"sh/y1w7ihcf","slide":5,"name":"knn-node","bbox":[42,416,360,140]}
+{"kind":"shape","id":"sh/z2p8bmt0","slide":5,"name":"rrf-node","bbox":[554,330,270,154]}
+{"kind":"shape","id":"sh/03ypkru5","slide":5,"name":"source-node","bbox":[938,330,300,154]}
+{"kind":"shape","id":"sh/l47qdcbq","slide":5,"bbox":[402,314,152,93]}
+{"kind":"shape","id":"sh/qxw7exc3","slide":5,"bbox":[402,407,152,79]}
+{"kind":"shape","id":"sh/by5872to","slide":5,"bbox":[824,407,114,0]}
+{"kind":"textbox","id":"sh/b6h036l0","slide":5,"name":"text-68-264","text":"LEXICAL","textPreview":"LEXICAL","textChars":7,"textLines":1,"bbox":[68,264,120,22]}
+{"kind":"textbox","id":"sh/a58zu14v","slide":5,"name":"text-68-302","text":"BM25","textPreview":"BM25","textChars":4,"textLines":1,"bbox":[68,302,135,42]}
+{"kind":"textbox","id":"sh/x8ji5w36","slide":5,"name":"text-220-286","text":"Mot exact\nnom propre\njargon métier","textPreview":"Mot exact | nom propre | jargon métier","textChars":34,"textLines":3,"bbox":[220,286,160,78]}
+{"kind":"textbox","id":"sh/c7qhwbml","slide":5,"name":"text-68-436","text":"SÉMANTIQUE","textPreview":"SÉMANTIQUE","textChars":10,"textLines":1,"bbox":[68,436,140,22]}
+{"kind":"textbox","id":"sh/za1076lc","slide":5,"name":"text-68-474","text":"kNN","textPreview":"kNN","textChars":3,"textLines":1,"bbox":[68,474,135,42]}
+{"kind":"textbox","id":"sh/y9szy14r","slide":5,"name":"text-220-458","text":"Idée proche\nmultilingue\nreformulation","textPreview":"Idée proche | multilingue | reformulation","textChars":37,"textLines":3,"bbox":[220,458,160,78]}
+{"kind":"textbox","id":"sh/lcji9g3i","slide":5,"name":"text-580-350","text":"FUSION","textPreview":"FUSION","textChars":6,"textLines":1,"bbox":[580,350,100,22]}
+{"kind":"textbox","id":"sh/kbah0bmx","slide":5,"name":"text-580-382","text":"RRF","textPreview":"RRF","textChars":3,"textLines":1,"bbox":[580,382,100,46]}
+{"kind":"textbox","id":"sh/fex0vmls","slide":5,"name":"text-580-436","text":"rangs réciproques","textPreview":"rangs réciproques","textChars":17,"textLines":1,"bbox":[580,436,200,28]}
+{"kind":"textbox","id":"sh/edozmh4n","slide":5,"name":"text-964-350","text":"RÉSULTATS","textPreview":"RÉSULTATS","textChars":9,"textLines":1,"bbox":[964,350,110,22]}
+{"kind":"textbox","id":"sh/ilgbq9s7","slide":5,"name":"text-964-382","text":"Sources","textPreview":"Sources","textChars":7,"textLines":1,"bbox":[964,382,170,46]}
+{"kind":"textbox","id":"sh/36pcje9s","slide":5,"name":"text-964-430","text":"meilleur chunk\n+ références d’appui","textPreview":"meilleur chunk | + références d’appui","textChars":35,"textLines":2,"bbox":[964,430,220,52]}
+{"kind":"textbox","id":"sh/47ytsjad","slide":5,"name":"text-42-590","text":"Résultat : un fichier pertinent ne gagne ni par répétition de mots, ni par similarité vague.","textPreview":"Résultat : un fichier pertinent ne gagne ni par répétition de mots, ni par similarité vague.","textChars":92,"textLines":1,"bbox":[42,590,1100,50]}
+{"kind":"textbox","id":"sh/587ulory","slide":5,"name":"slide-5-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
+{"kind":"textbox","id":"sh/uhwbm9sb","slide":5,"name":"slide-5-footer-number","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
+{"kind":"notes","id":"nt/c9ozks","slide":5,"text":"Expliquer le compromis évité : la précision lexicale et la compréhension sémantique ne sont pas mises en concurrence, elles sont fusionnées.\n\n[Sources]\n- AGENTS.md §7.3 — BM25 + approximate kNN + Reciprocal Rank Fusion\n- backend/src/local_knowledge/application/ranking.py\n- backend/src/local_knowledge/application/search/service.py\n[/Sources]"}
+{"kind":"slide","id":"sl/5y2dy0","slide":6,"title":"La confidentialité est une frontière système.","textShapes":13}
+{"kind":"textbox","id":"sh/9ofa5sve","slide":6,"name":"slide-6-title","text":"La confidentialité est une frontière système.","textPreview":"La confidentialité est une frontière système.","textChars":45,"textLines":1,"bbox":[42,34,1196,100]}
+{"kind":"textbox","id":"sh/m14badc3","slide":6,"name":"text-42-225","text":"Zéro donnée\nhors de la\nmachine.","textPreview":"Zéro donnée | hors de la | machine.","textChars":31,"textLines":3,"bbox":[42,225,410,224]}
+{"kind":"textbox","id":"sh/72ds3ido","slide":6,"name":"text-42-490","text":"Pas de télémétrie. Pas de repli cloud. Pas de chemin arbitraire à ouvrir.","textPreview":"Pas de télémétrie. Pas de repli cloud. Pas de chemin arbitraire à ouvrir.","textChars":73,"textLines":1,"bbox":[42,490,390,78]}
+{"kind":"shape","id":"sh/wr6tg7u5","slide":6,"name":"rule","bbox":[510,226,690,0.01]}
+{"kind":"textbox","id":"sh/hsfa9cvq","slide":6,"name":"text-510-244","text":"CONSENTEMENT","textPreview":"CONSENTEMENT","textChars":12,"textLines":1,"bbox":[510,244,220,30]}
+{"kind":"textbox","id":"sh/upobexcz","slide":6,"name":"text-742-240","text":"Aucun dossier n’est lu avant approbation explicite.","textPreview":"Aucun dossier n’est lu avant approbation explicite.","textChars":51,"textLines":1,"bbox":[742,240,458,58]}
+{"kind":"shape","id":"sh/vqxs72dk","slide":6,"name":"rule","bbox":[510,326,690,0.01]}
+{"kind":"textbox","id":"sh/cv2943u1","slide":6,"name":"text-510-344","text":"LOOPBACK","textPreview":"LOOPBACK","textChars":8,"textLines":1,"bbox":[510,344,220,30]}
+{"kind":"textbox","id":"sh/dwvax8vm","slide":6,"name":"text-742-340","text":"REST, Elasticsearch et Ollama restent sur 127.0.0.1.","textPreview":"REST, Elasticsearch et Ollama restent sur 127.0.0.1.","textChars":52,"textLines":1,"bbox":[742,340,458,58]}
+{"kind":"shape","id":"sh/hovad0zi","slide":6,"name":"rule","bbox":[510,426,690,0.01]}
+{"kind":"textbox","id":"sh/gnmtkvix","slide":6,"name":"text-510-444","text":"SECRETS","textPreview":"SECRETS","textChars":7,"textLines":1,"bbox":[510,444,220,30]}
+{"kind":"textbox","id":"sh/fmdsbqhc","slide":6,"name":"text-742-440","text":"Jetons et identifiants vivent dans Keychain, jamais dans les fichiers.","textPreview":"Jetons et identifiants vivent dans Keychain, jamais dans les fichiers.","textChars":70,"textLines":1,"bbox":[742,440,458,58]}
+{"kind":"shape","id":"sh/ulkbil0r","slide":6,"name":"rule","bbox":[510,526,690,0.01]}
+{"kind":"textbox","id":"sh/psvah0ze","slide":6,"name":"text-510-544","text":"OUVERTURE","textPreview":"OUVERTURE","textChars":9,"textLines":1,"bbox":[510,544,220,30]}
+{"kind":"textbox","id":"sh/4rmtofyt","slide":6,"name":"text-742-540","text":"Le serveur résout un source_id, revalide le chemin et bloque les échappements.","textPreview":"Le serveur résout un source_id, revalide le chemin et bloque les échappements.","textChars":78,"textLines":1,"bbox":[742,540,458,58]}
+{"kind":"textbox","id":"sh/3qdsfah8","slide":6,"name":"slide-6-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
+{"kind":"textbox","id":"sh/2p4bm5gn","slide":6,"name":"slide-6-footer-number","text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
+{"kind":"notes","id":"nt/5y2dy0","slide":6,"text":"Faire de la confidentialité une propriété observable de l’architecture, pas une formulation marketing.\n\n[Sources]\n- AGENTS.md §5.1 — consent and defaults\n- AGENTS.md §8.1–8.2 — authenticated loopback REST/MCP and safe open_source\n- AGENTS.md §9 — privacy and security release blockers\n[/Sources]"}
+{"kind":"slide","id":"sl/iw4wae","slide":7,"title":"Ce n’est plus une maquette : le cœur est livré.","textShapes":13}
+{"kind":"textbox","id":"sh/rqlkna94","slide":7,"name":"slide-7-title","text":"Ce n’est plus une maquette : le cœur est livré.","textPreview":"Ce n’est plus une maquette : le cœur est livré.","textChars":47,"textLines":1,"bbox":[42,34,1196,100]}
+{"kind":"textbox","id":"sh/srulwfap","slide":7,"name":"text-42-126","text":"Backend, indexation, retrieval, API, MCP et client macOS ont du code de production et des tests cités dans le ledger.","textPreview":"Backend, indexation, retrieval, API, MCP et client macOS ont du code de production et des tests cités dans le ledger.","textChars":117,"textLines":1,"bbox":[42,126,1130,60]}
+{"kind":"shape","id":"sh/ds32pkru","slide":7,"name":"metric-1","bbox":[42,292,376,318]}
+{"kind":"textbox","id":"sh/i1s3q5s7","slide":7,"name":"text-70-330","text":"17","textPreview":"17","textChars":2,"textLines":1,"bbox":[70,330,310,100]}
+{"kind":"textbox","id":"sh/321kjq9s","slide":7,"name":"text-70-447","text":"capacités","textPreview":"capacités","textChars":9,"textLines":1,"bbox":[70,447,300,42]}
+{"kind":"textbox","id":"sh/4nalsvad","slide":7,"name":"text-70-516","text":"marquées « Implemented » dans le ledger","textPreview":"marquées « Implemented » dans le ledger","textChars":39,"textLines":1,"bbox":[70,516,310,60]}
+{"kind":"shape","id":"sh/5oj2l0ry","slide":7,"name":"metric-2","bbox":[452,292,376,318]}
+{"kind":"textbox","id":"sh/2xc32psr","slide":7,"name":"text-480-330","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[480,330,310,100]}
+{"kind":"textbox","id":"sh/ni54vu9c","slide":7,"name":"text-480-447","text":"formats","textPreview":"formats","textChars":7,"textLines":1,"bbox":[480,447,300,42]}
+{"kind":"textbox","id":"sh/rapkbq14","slide":7,"name":"text-480-516","text":"PDF · TXT · Markdown · PowerPoint","textPreview":"PDF · TXT · Markdown · PowerPoint","textChars":33,"textLines":1,"bbox":[480,516,310,60]}
+{"kind":"shape","id":"sh/q9gjilkj","slide":7,"name":"metric-3","bbox":[862,292,376,318]}
+{"kind":"textbox","id":"sh/dc72dgja","slide":7,"name":"text-890-330","text":"768D","textPreview":"768D","textChars":4,"textLines":1,"bbox":[890,330,310,100]}
+{"kind":"textbox","id":"sh/cby1kb2p","slide":7,"name":"text-890-447","text":"embeddings","textPreview":"embeddings","textChars":10,"textLines":1,"bbox":[890,447,300,42]}
+{"kind":"textbox","id":"sh/ze9kfq1g","slide":7,"name":"text-890-516","text":"embeddinggemma local et normalisé","textPreview":"embeddinggemma local et normalisé","textChars":33,"textLines":1,"bbox":[890,516,310,60]}
+{"kind":"textbox","id":"sh/edgjmlkv","slide":7,"name":"slide-7-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
+{"kind":"textbox","id":"sh/1gr2h0j6","slide":7,"name":"slide-7-footer-number","text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
+{"kind":"notes","id":"nt/iw4wae","slide":7,"text":"Le chiffre 17 vient du comptage des lignes Implemented du ledger, de la gouvernance jusqu’à la saisie vocale. Ne pas le présenter comme un KPI d’usage.\n\n[Sources]\n- AGENTS.md §11 — feature ledger, 17 Implemented capability rows\n- AGENTS.md §1 — four supported file formats\n- AGENTS.md §3.2 and §7.1 — embeddinggemma, 768 dimensions\n[/Sources]"}
+{"kind":"slide","id":"sl/c5zc04","slide":8,"title":"Un seul moteur, deux expériences.","textShapes":11}
+{"kind":"textbox","id":"sh/v69gbeh8","slide":8,"name":"slide-8-title","text":"Un seul moteur, deux expériences.","textPreview":"Un seul moteur, deux expériences.","textChars":33,"textLines":1,"bbox":[42,34,1196,100]}
+{"kind":"textbox","id":"sh/g72x4jyt","slide":8,"name":"text-42-126","text":"L’interface humaine et l’interface agentique partagent les mêmes règles de recherche, de classement et d’ouverture.","textPreview":"L’interface humaine et l’interface agentique partagent les mêmes règles de recherche, de classement et d’ouverture.","textChars":115,"textLines":1,"bbox":[42,126,1130,64]}
+{"kind":"shape","id":"sh/h8bydoze","slide":8,"name":"human-surface","bbox":[42,262,560,308]}
+{"kind":"shape","id":"sh/i9kf6tgz","slide":8,"name":"agent-surface","bbox":[678,262,560,308]}
+{"kind":"textbox","id":"sh/3atgfyhk","slide":8,"name":"text-72-292","text":"POUR LES HUMAINS","textPreview":"POUR LES HUMAINS","textChars":16,"textLines":1,"bbox":[72,292,250,26]}
+{"kind":"textbox","id":"sh/4b2x83y5","slide":8,"name":"text-72-340","text":"SwiftUI natif","textPreview":"SwiftUI natif","textChars":13,"textLines":1,"bbox":[72,340,450,48]}
+{"kind":"textbox","id":"sh/5cbyh8za","slide":8,"name":"text-72-410","text":"Raccourci global\nrecherche au clavier ou à la voix\nmenu-bar de statut\nouverture en un geste","textPreview":"Raccourci global | recherche au clavier ou à la voix | menu-bar de statut | ouverture en un geste","textChars":91,"textLines":4,"bbox":[72,410,440,126]}
+{"kind":"textbox","id":"sh/qxkfatgv","slide":8,"name":"text-708-292","text":"POUR LES AGENTS","textPreview":"POUR LES AGENTS","textChars":15,"textLines":1,"bbox":[708,292,250,26]}
+{"kind":"textbox","id":"sh/rytgjyhg","slide":8,"name":"text-708-340","text":"MCP local","textPreview":"MCP local","textChars":9,"textLines":1,"bbox":[708,340,450,48]}
+{"kind":"textbox","id":"sh/je54j65s","slide":8,"name":"text-708-410","text":"search_local_knowledge\nget_source_context\nlist_recent_sources\nopen_source explicite","textPreview":"search_local_knowledge | get_source_context | list_recent_sources | open_source explicite","textChars":83,"textLines":4,"bbox":[708,410,450,126]}
+{"kind":"shape","id":"sh/idc3a1o7","slide":8,"name":"shared-service","bbox":[548,210,184,44]}
+{"kind":"textbox","id":"sh/5gnmlwny","slide":8,"name":"text-560-220","text":"MÊME SERVICE","textPreview":"MÊME SERVICE","textChars":12,"textLines":1,"bbox":[560,220,160,24]}
+{"kind":"textbox","id":"sh/4felcb6d","slide":8,"name":"slide-8-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
+{"kind":"textbox","id":"sh/valkfm5g","slide":8,"name":"slide-8-footer-number","text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
+{"kind":"notes","id":"nt/c5zc04","slide":8,"text":"C’est un multiplicateur : chaque amélioration du service de recherche bénéficie immédiatement au client macOS, à REST et à MCP.\n\n[Sources]\n- AGENTS.md §3.1 — shared application interfaces\n- AGENTS.md §8.2 — exact initial MCP tool set\n- AGENTS.md §8.3 — native macOS client\n[/Sources]"}
+{"kind":"slide","id":"sl/qp46oz","slide":9,"title":"Pourquoi ce prototype peut gagner.","textShapes":13}
+{"kind":"textbox","id":"sh/oj29czm1","slide":9,"name":"slide-9-title","text":"Pourquoi ce prototype peut gagner.","textPreview":"Pourquoi ce prototype peut gagner.","textChars":34,"textLines":1,"bbox":[42,34,1196,100]}
+{"kind":"textbox","id":"sh/nits3u5g","slide":9,"name":"text-42-128","text":"Il combine une utilité immédiate, une vraie discipline sécurité et une voie claire vers l’usage agentique.","textPreview":"Il combine une utilité immédiate, une vraie discipline sécurité et une voie claire vers l’usage agentique.","textChars":106,"textLines":1,"bbox":[42,128,1100,54]}
+{"kind":"shape","id":"sh/mhkra94b","slide":9,"name":"difference-rule-1","bbox":[42,270,330,0.01]}
+{"kind":"textbox","id":"sh/1gba14nq","slide":9,"name":"text-42-296","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[42,296,80,28]}
+{"kind":"textbox","id":"sh/0v298zm5","slide":9,"name":"text-42-352","text":"Local de bout en bout","textPreview":"Local de bout en bout","textChars":21,"textLines":1,"bbox":[42,352,340,82]}
+{"kind":"textbox","id":"sh/zu98zu5k","slide":9,"name":"text-42-468","text":"Même les embeddings, la voix et les requêtes restent sur l’appareil.","textPreview":"Même les embeddings, la voix et les requêtes restent sur l’appareil.","textChars":68,"textLines":1,"bbox":[42,468,340,104]}
+{"kind":"shape","id":"sh/et0r6p4z","slide":9,"name":"difference-rule-2","bbox":[452,270,330,0.01]}
+{"kind":"textbox","id":"sh/dsrqxkne","slide":9,"name":"text-452-296","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[452,296,80,28]}
+{"kind":"textbox","id":"sh/cri94fmt","slide":9,"name":"text-452-352","text":"Une seule vérité de ranking","textPreview":"Une seule vérité de ranking","textChars":27,"textLines":1,"bbox":[452,352,340,82]}
+{"kind":"textbox","id":"sh/yx4ziloj","slide":9,"name":"text-452-468","text":"REST, MCP et UI retournent le même ordre stable, traçable jusqu’au chunk.","textPreview":"REST, MCP et UI retournent le même ordre stable, traçable jusqu’au chunk.","textChars":73,"textLines":1,"bbox":[452,468,340,104]}
+{"kind":"shape","id":"sh/jydgrqp4","slide":9,"name":"difference-rule-3","bbox":[862,270,330,0.01]}
+{"kind":"textbox","id":"sh/kzmhkv6p","slide":9,"name":"text-862-296","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[862,296,80,28]}
+{"kind":"textbox","id":"sh/l0vytg7u","slide":9,"name":"text-862-352","text":"Natif et agentique","textPreview":"Natif et agentique","textChars":18,"textLines":1,"bbox":[862,352,340,82]}
+{"kind":"textbox","id":"sh/atkzu1o7","slide":9,"name":"text-862-468","text":"Le raccourci macOS sert l’humain.\nMCP donne le même contexte aux agents.","textPreview":"Le raccourci macOS sert l’humain. | MCP donne le même contexte aux agents.","textChars":72,"textLines":2,"bbox":[862,468,340,104]}
+{"kind":"textbox","id":"sh/butgn6ps","slide":9,"name":"slide-9-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
+{"kind":"textbox","id":"sh/wv2hwb6d","slide":9,"name":"slide-9-footer-number","text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
+{"kind":"notes","id":"nt/qp46oz","slide":9,"text":"Synthétiser la différenciation sans répéter la liste des fonctions : confidentialité structurelle, cohérence produit, double canal humain-agent.\n\n[Sources]\n- AGENTS.md §7.3 — stable shared ranking\n- AGENTS.md §8 — REST/MCP/macOS interfaces\n- AGENTS.md §9 — on-device privacy constraints\n[/Sources]"}
+{"kind":"slide","id":"sl/qitye5","slide":10,"title":"Après le hackathon : industrialiser la promesse.","textShapes":13}
+{"kind":"textbox","id":"sh/3etw3uhc","slide":10,"name":"slide-10-title","text":"Après le hackathon : industrialiser la promesse.","textPreview":"Après le hackathon : industrialiser la promesse.","textChars":48,"textLines":1,"bbox":[42,34,1196,100]}
+{"kind":"textbox","id":"sh/4f2dczix","slide":10,"name":"text-42-130","text":"Le ledger distingue clairement ce qui est prêt, ce qui doit être packagé et ce qui reste une extension.","textPreview":"Le ledger distingue clairement ce qui est prêt, ce qui doit être packagé et ce qui reste une extension.","textChars":103,"textLines":1,"bbox":[42,130,1100,50]}
+{"kind":"shape","id":"sh/pgbe54zi","slide":10,"name":"roadmap-line","bbox":[42,309,1110,0.01]}
+{"kind":"shape","id":"sh/qhkve903","slide":10,"name":"stage-01-dot","bbox":[42,302,14,14]}
+{"kind":"textbox","id":"sh/ritw7eho","slide":10,"name":"text-42-342","text":"01 · AUJOURD’HUI","textPreview":"01 · AUJOURD’HUI","textChars":16,"textLines":1,"bbox":[42,342,300,34]}
+{"kind":"textbox","id":"sh/cj2xgjit","slide":10,"name":"text-42-394","text":"Démo end-to-end","textPreview":"Démo end-to-end","textChars":15,"textLines":1,"bbox":[42,394,326,82]}
+{"kind":"textbox","id":"sh/dkve9oze","slide":10,"name":"text-42-492","text":"Indexation, recherche hybride, REST, MCP, overlay macOS et voix locale.","textPreview":"Indexation, recherche hybride, REST, MCP, overlay macOS et voix locale.","textChars":71,"textLines":1,"bbox":[42,492,326,98]}
+{"kind":"shape","id":"sh/6l0v250j","slide":10,"name":"stage-02-dot","bbox":[452,302,14,14]}
+{"kind":"textbox","id":"sh/7m9wvah4","slide":10,"name":"text-452-342","text":"02 · PROCHAINE ÉTAPE","textPreview":"02 · PROCHAINE ÉTAPE","textChars":20,"textLines":1,"bbox":[452,342,300,34]}
+{"kind":"textbox","id":"sh/fmtk3m1s","slide":10,"name":"text-452-394","text":"Packaging production","textPreview":"Packaging production","textChars":20,"textLines":1,"bbox":[452,394,326,82]}
+{"kind":"textbox","id":"sh/el03uh0n","slide":10,"name":"text-452-492","text":"launchd, signature, notarisation, installation et cycle de mise à jour.","textPreview":"launchd, signature, notarisation, installation et cycle de mise à jour.","textChars":71,"textLines":1,"bbox":[452,492,326,98]}
+{"kind":"shape","id":"sh/1obm5wzy","slide":10,"name":"stage-03-dot","bbox":[862,302,14,14]}
+{"kind":"textbox","id":"sh/0n2lwrid","slide":10,"name":"text-862-342","text":"03 · EXTENSIONS","textPreview":"03 · EXTENSIONS","textChars":15,"textLines":1,"bbox":[862,342,300,34]}
+{"kind":"textbox","id":"sh/ri9kzm1w","slide":10,"name":"text-862-394","text":"Plus de connaissance","textPreview":"Plus de connaissance","textChars":20,"textLines":1,"bbox":[862,394,326,82]}
+{"kind":"textbox","id":"sh/qh03qh0b","slide":10,"name":"text-862-492","text":"OCR, pages web, extension navigateur et nouveaux connecteurs explicites.","textPreview":"OCR, pages web, extension navigateur et nouveaux connecteurs explicites.","textChars":72,"textLines":1,"bbox":[862,492,326,98]}
+{"kind":"textbox","id":"sh/dkr21cj2","slide":10,"name":"slide-10-footer-label","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,667,300,20]}
+{"kind":"textbox","id":"sh/sjilsrih","slide":10,"name":"slide-10-footer-number","text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1170,662,68,24]}
+{"kind":"notes","id":"nt/qitye5","slide":10,"text":"Présenter la feuille de route comme un ordre d’industrialisation, pas comme des capacités déjà livrées.\n\n[Sources]\n- AGENTS.md §11 — Deferred: launchd packaging, signing/notarization, OCR, web ingestion, browser extension/UI\n[/Sources]"}
+{"kind":"slide","id":"sl/jc0six","slide":11,"title":"LOCAL KNOWLEDGE SEARCH","textShapes":4}
+{"kind":"textbox","id":"sh/fa1on6ps","slide":11,"name":"text-42-44","text":"LOCAL KNOWLEDGE SEARCH","textPreview":"LOCAL KNOWLEDGE SEARCH","textChars":22,"textLines":1,"bbox":[42,44,360,28]}
+{"kind":"textbox","id":"sh/gba5gbqx","slide":11,"name":"closing-message","text":"Le Mac devient une\nmémoire privée,\ninstantanée et\nactionnable.","textPreview":"Le Mac devient une | mémoire privée, | instantanée et | actionnable.","textChars":62,"textLines":4,"bbox":[42,150,1060,360]}
+{"kind":"shape","id":"sh/1cj6pw7i","slide":11,"name":"closing-accent","bbox":[42,548,190,0.01]}
+{"kind":"textbox","id":"sh/658nah8v","slide":11,"name":"text-42-586","text":"Prochaine étape : packaging production + pilote utilisateur.","textPreview":"Prochaine étape : packaging production + pilote utilisateur.","textChars":60,"textLines":1,"bbox":[42,586,900,54]}
+{"kind":"textbox","id":"sh/r6hojmpg","slide":11,"name":"text-1030-614","text":"HACKATHON · 2026","textPreview":"HACKATHON · 2026","textChars":16,"textLines":1,"bbox":[1030,614,208,28]}
+{"kind":"notes","id":"nt/jc0six","slide":11,"text":"Revenir à la promesse d’ouverture. La demande est concrète : transformer la démo en build distribuable et l’éprouver avec un petit pilote.\n\n[Sources]\n- README.md — current build flow\n- AGENTS.md §11 — deferred production packaging work\n[/Sources]"}

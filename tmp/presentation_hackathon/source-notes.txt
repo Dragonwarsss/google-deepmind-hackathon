@@ -1,0 +1,47 @@
+Communication job
+By the end, hackathon judges should choose Local Knowledge Search for a pilot
+because it already delivers private, native, end-to-end local retrieval for
+both people and agents from one trusted application service.
+
+Primary local sources
+- /Users/mehdi/Documents/Google Deepmind/README.md
+- /Users/mehdi/Documents/Google Deepmind/AGENTS.md
+- /Users/mehdi/Documents/Google Deepmind/backend/
+- /Users/mehdi/Documents/Google Deepmind/macos/LocalKnowledgeSearch/
+
+Generated visual
+- /Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon/assets/local_knowledge_hero.png
+- Built-in OpenAI image generation.
+- Final prompt:
+  Use case: stylized-concept
+  Asset type: 16:9 PowerPoint hero visual for a hackathon pitch
+  Primary request: an elegant editorial 3D illustration about private local
+  knowledge search on a Mac — a calm constellation of document pages, PDF
+  sheets, markdown notes and presentation slides orbiting around a luminous
+  search focus, all contained inside a subtle glass-like desktop boundary to
+  communicate “everything stays on this machine”
+  Scene/backdrop: clean warm off-white studio background with graphite and pale
+  gray elements
+  Style/medium: premium minimal 3D editorial illustration, soft tactile paper
+  textures, restrained and sophisticated, presentation-quality
+  Composition/framing: wide landscape composition; visual cluster concentrated
+  on the right two-thirds; generous clean negative space on the left third for
+  slide title; clear depth and one dominant focal point
+  Lighting/mood: soft directional studio light, precise, calm, trustworthy
+  Color palette: off-white, charcoal, pale gray, one electric azure accent
+  (#3D8DFF)
+  Constraints: no readable text, no logos, no people, no recognizable brand UI,
+  no watermark, no cloud symbols, no network globe; visually communicate
+  local-first privacy and instant retrieval without implying remote services
+
+Deck factual guardrails
+- “17 capabilities implemented” is the count of Implemented rows in the feature
+  ledger from repository governance through on-device voice input.
+- Supported indexed formats are PDF, TXT, Markdown, and PowerPoint.
+- Embeddings use local Ollama `embeddinggemma`, 768 normalized dimensions.
+- Elasticsearch is pinned to 9.4.2 and remains loopback-only.
+- The macOS client targets macOS 14+, Swift 6, SwiftUI.
+- Runtime content, embeddings, queries, metadata, microphone audio, and
+  transcripts must remain on-device.
+- Signing/notarization, launchd packaging, OCR, web ingestion, browser extension,
+  and browser UI are explicitly deferred in the ledger.

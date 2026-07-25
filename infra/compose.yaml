@@ -1,0 +1,88 @@
+# Single-node Elasticsearch for local development.
+#
+# Pinned to an exact image tag: a vector-dimension, mapping, or analyzer change
+# between versions requires a new physical index and a full rebuild, so the
+# version is never allowed to drift silently.
+#
+# Security stays enabled and the port is published to 127.0.0.1 only, so nothing
+# on the local network can reach the search plane.
+#
+# The password is read from the environment and is never written into this file.
+# Store it in the Keychain for the backend to read:
+#
+#   security add-generic-password \
+#     -s com.localknowledge.LocalKnowledgeSearch \
+#     -a elasticsearch-password -w
+#
+# Start with:
+#
+#   ELASTIC_PASSWORD="$(security find-generic-password \
+#     -s com.localknowledge.LocalKnowledgeSearch \
+#     -a elasticsearch-password -w)" docker compose up -d
+#
+# Then copy the generated CA out of the container and point the backend at it:
+#
+#   docker compose cp \
+#     elasticsearch:/usr/share/elasticsearch/config/certs/http_ca.crt ./certs/
+#   export LOCAL_KNOWLEDGE_ES_CA_CERTS="$PWD/certs/http_ca.crt"
+
+name: local-knowledge-search
+
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:9.4.2
+    container_name: local-knowledge-elasticsearch
+    environment:
+      # A single node has no peers to elect a master from.
+      discovery.type: single-node
+      ELASTIC_PASSWORD: ${ELASTIC_PASSWORD:?ELASTIC_PASSWORD must be set}
+      # Security and HTTP TLS are deliberately NOT set here.
+      #
+      # Elasticsearch enables authentication by default and, on first boot, its
+      # security auto-configuration generates a CA and node certificate into
+      # config/certs and turns on HTTPS. That auto-configuration is skipped the
+      # moment any `xpack.security.*` setting is supplied explicitly. Setting
+      # `xpack.security.enabled: "true"` therefore has the opposite of the intended
+      # effect: the node comes up authenticated but serving plaintext HTTP.
+      # Setting `xpack.security.http.ssl.enabled` or the transport equivalent
+      # instead makes the node refuse to boot, because it then expects a key and
+      # certificate this file does not provide.
+      #
+      # Leaving the namespace alone is what actually yields authenticated HTTPS.
+      # Transport TLS is irrelevant for a single node: it has no peers.
+      #
+      # Stay on the free basic license so ranking never depends on a licensed
+      # feature. This is a different namespace and does not affect auto-configuration.
+      xpack.license.self_generated.type: basic
+      # Bounded heap: the index shares a laptop with the user's real work.
+      ES_JAVA_OPTS: -Xms1g -Xmx1g
+    ports:
+      # Loopback only. Never 0.0.0.0.
+      - "127.0.0.1:9200:9200"
+    volumes:
+      - elasticsearch-data:/usr/share/elasticsearch/data
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 65536
+        hard: 65536
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          curl -sf -u "elastic:$${ELASTIC_PASSWORD}"
+          --cacert config/certs/http_ca.crt
+          https://localhost:9200/_cluster/health || exit 1
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 60s
+    restart: unless-stopped
+
+volumes:
+  # Named and persistent: the index is a rebuildable derivative, but rebuilding it
+  # costs a full re-embed of every document, so it should survive a restart.
+  elasticsearch-data:
+    name: local-knowledge-elasticsearch-data

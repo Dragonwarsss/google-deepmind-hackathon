@@ -1,0 +1,84 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "local-knowledge-search"
+version = "0.1.0"
+description = "Private, local-first semantic and lexical search for macOS files"
+readme = "../README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "elasticsearch[async]>=9.1,<10",
+  "fastapi>=0.116,<1",
+  "httpx>=0.28,<1",
+  "keyring>=25.6,<26",
+  "mcp>=1.26,<2",
+  "pydantic>=2.11,<3",
+  "pydantic-settings>=2.10,<3",
+  "pymupdf>=1.26,<2",
+  "python-pptx>=1.0,<2",
+  "transformers>=4.55,<5",
+  "uvicorn[standard]>=0.35,<1",
+  "watchdog>=6,<7",
+]
+
+[project.optional-dependencies]
+# Needed only to provision embeddinggemma tokenizer assets from the local Ollama
+# model blob; the runtime never imports it.
+tokenizer = [
+  "gguf>=0.10,<1",
+]
+dev = [
+  "mypy>=1.17,<2",
+  "pytest>=8.4,<9",
+  "pytest-asyncio>=1.1,<2",
+  "ruff>=0.12,<1",
+  "gguf>=0.10,<1",
+]
+
+[project.scripts]
+local-knowledge = "local_knowledge.interfaces.cli:main"
+local-knowledge-api = "local_knowledge.interfaces.http.app:main"
+local-knowledge-mcp = "local_knowledge.interfaces.mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/local_knowledge"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers -m 'not integration'"
+asyncio_mode = "auto"
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+  "integration: requires an explicitly available local service",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true
+mypy_path = ["src"]
+packages = ["local_knowledge", "tests"]
+
+# This module exists to drive PyMuPDF and python-pptx, neither of which ships
+# type information. Confining the untyped surface to one fixture builder keeps
+# every other module fully strict.
+[[tool.mypy.overrides]]
+module = ["tests.fixtures.builders"]
+disallow_untyped_calls = false
+
+# Neither library ships type information. Both are confined to the one-off
+# tokenizer provisioning path.
+[[tool.mypy.overrides]]
+module = ["tokenizers.*", "gguf.*"]
+ignore_missing_imports = true
+

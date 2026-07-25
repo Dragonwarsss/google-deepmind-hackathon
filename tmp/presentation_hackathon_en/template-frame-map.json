@@ -1,0 +1,243 @@
+{
+  "outputSlides": [
+    {
+      "outputSlide": 1,
+      "sourceSlide": 1,
+      "narrativeRole": "opening thesis",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": ["sh/7qp4be9c", "nt/y90nupkv"]
+        }
+      ]
+    },
+    {
+      "outputSlide": 2,
+      "sourceSlide": 2,
+      "narrativeRole": "problem framing",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": [
+            "sh/bip8jmho",
+            "sh/9072xkry",
+            "sh/a10jqpsj",
+            "sh/x4r21kru",
+            "sh/q5wjelsz",
+            "sh/ove9o7yd",
+            "sh/nu58f2hs",
+            "sh/wjy9sry9",
+            "nt/hwbqtkby"
+          ]
+        }
+      ]
+    },
+    {
+      "outputSlide": 3,
+      "sourceSlide": 3,
+      "narrativeRole": "product experience flow",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": [
+            "sh/ja54na9g",
+            "sh/cza94vmx",
+            "sh/3ah8rqlg",
+            "sh/pcjqtg36",
+            "sh/n6ls3alk",
+            "sh/n2l4fq98",
+            "sh/m1c3mlsn",
+            "sh/83ulovat",
+            "sh/v6l4jq94",
+            "sh/a5c3ql8z",
+            "nt/ofy9wn61"
+          ]
+        }
+      ]
+    },
+    {
+      "outputSlide": 4,
+      "sourceSlide": 4,
+      "narrativeRole": "architecture explanation",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": [
+            "sh/jm5gze1g",
+            "sh/1cj2d8b6",
+            "sh/jadsz2xk",
+            "sh/w72947yt",
+            "sh/a5kr2xg3",
+            "sh/v6tsv2xo",
+            "sh/h4fa9wfy",
+            "sh/p0batw72",
+            "sh/3ytsrmpw",
+            "sh/2xkrih8b",
+            "sh/gv29g7q5",
+            "sh/fu9sn2p0",
+            "sh/et0reh8f",
+            "sh/tsrqlc7u",
+            "nt/jyx0ra1s"
+          ]
+        }
+      ]
+    },
+    {
+      "outputSlide": 5,
+      "sourceSlide": 5,
+      "narrativeRole": "retrieval differentiation",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": [
+            "sh/4ji5kbid",
+            "sh/dgbulwnm",
+            "sh/ahkvi1cb",
+            "sh/v2twb6dw",
+            "sh/58vehgvy",
+            "sh/sb6xsvu9",
+            "sh/tcfel0vu",
+            "sh/gfi5grih",
+            "sh/fe94nm1w",
+            "nt/i107q5of"
+          ]
+        }
+      ]
+    },
+    {
+      "outputSlide": 6,
+      "sourceSlide": 6,
+      "narrativeRole": "privacy evidence",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": [
+            "sh/twfux0ne",
+            "sh/yhg7epsj",
+            "sh/zi98nu94",
+            "sh/98rqt4r6",
+            "sh/ml07i9sv",
+            "sh/pc76hkr2",
+            "sh/v2tcn650",
+            "sh/5svutgni",
+            "sh/47mt0b6x",
+            "nt/x8f69ofe"
+          ]
+        }
+      ]
+    },
+    {
+      "outputSlide": 7,
+      "sourceSlide": 7,
+      "narrativeRole": "implementation proof",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": [
+            "sh/o761ov2t",
+            "sh/cb2tkvap",
+            "sh/zedcfa9g",
+            "sh/kzmdova1",
+            "sh/fi9c369c",
+            "sh/n6x0fqlo",
+            "nt/gnmp4jqx"
+          ]
+        }
+      ]
+    },
+    {
+      "outputSlide": 8,
+      "sourceSlide": 8,
+      "narrativeRole": "people and agent interfaces",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": [
+            "sh/1k7edwv2",
+            "sh/18byd4zy",
+            "sh/6h0fypgb",
+            "sh/tkby9kzm",
+            "sh/sjix0zy1",
+            "sh/je9g3ahk",
+            "sh/id0fu50z",
+            "sh/o7ydoret",
+            "sh/m5gvmhwn",
+            "nt/fu1gfa1s"
+          ]
+        }
+      ]
+    },
+    {
+      "outputSlide": 9,
+      "sourceSlide": 9,
+      "narrativeRole": "competitive differentiation",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": [
+            "sh/bml0buxs",
+            "sh/1cfmhgne",
+            "sh/mdonql4z",
+            "sh/9gzml0nq",
+            "sh/ah8nu54b",
+            "sh/oza1gfyh",
+            "sh/3y107axw",
+            "sh/cnu1kzyd",
+            "nt/udsvah03"
+          ]
+        }
+      ]
+    },
+    {
+      "outputSlide": 10,
+      "sourceSlide": 10,
+      "narrativeRole": "roadmap",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": [
+            "sh/ozitcv29",
+            "sh/xc3mho32",
+            "sh/ydcnatkn",
+            "sh/l036l83y",
+            "sh/kzu5c32t",
+            "sh/m1cnetkj",
+            "sh/s7yt4b21",
+            "sh/d87uxg3m",
+            "sh/r6pcv6lw",
+            "sh/0bit8b2d",
+            "sh/1cru1g3y",
+            "nt/m90b6t0r"
+          ]
+        }
+      ]
+    },
+    {
+      "outputSlide": 11,
+      "sourceSlide": 11,
+      "narrativeRole": "closing resolution",
+      "reuseMode": "duplicate-slide",
+      "editTargets": [
+        {
+          "action": "rewrite",
+          "sourceElementIds": [
+            "sh/xcryxg7y",
+            "sh/n69grmpw",
+            "nt/jetc3ut0"
+          ]
+        }
+      ]
+    }
+  ],
+  "omittedSourceSlides": []
+}

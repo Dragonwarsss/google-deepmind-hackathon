@@ -1,0 +1,6 @@
+Intentional deviations from the French source deck
+- Slides 1–11: audience-facing French copy translated into natural English.
+- Slides 1–11: French presenter guidance in speaker notes translated to English.
+- All [Sources] blocks are preserved with the same source references.
+- No visual, structural, geometric, font, palette, image, or connector changes
+  are planned.

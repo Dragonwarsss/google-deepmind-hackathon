@@ -1,0 +1,134 @@
+{
+  "sourcePptx": "/Users/mehdi/Documents/Google Deepmind/Local_Knowledge_Search_Hackathon.pptx",
+  "mapPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-frame-map.json",
+  "output": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter.pptx",
+  "outputBytes": 1747456,
+  "sourceSlideCount": 11,
+  "slideCount": 11,
+  "previewDir": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview",
+  "layoutDir": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout",
+  "contactSheet": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-contact-sheet.png",
+  "slides": [
+    {
+      "outputSlide": 1,
+      "sourceSlide": 1,
+      "narrativeRole": "opening thesis",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-01.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-01.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-01.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-01.layout.json"
+    },
+    {
+      "outputSlide": 2,
+      "sourceSlide": 2,
+      "narrativeRole": "problem framing",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-02.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-02.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-02.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-02.layout.json"
+    },
+    {
+      "outputSlide": 3,
+      "sourceSlide": 3,
+      "narrativeRole": "product experience flow",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-03.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-03.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-03.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-03.layout.json"
+    },
+    {
+      "outputSlide": 4,
+      "sourceSlide": 4,
+      "narrativeRole": "architecture explanation",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-04.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-04.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-04.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-04.layout.json"
+    },
+    {
+      "outputSlide": 5,
+      "sourceSlide": 5,
+      "narrativeRole": "retrieval differentiation",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-05.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-05.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-05.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-05.layout.json"
+    },
+    {
+      "outputSlide": 6,
+      "sourceSlide": 6,
+      "narrativeRole": "privacy evidence",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-06.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-06.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-06.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-06.layout.json"
+    },
+    {
+      "outputSlide": 7,
+      "sourceSlide": 7,
+      "narrativeRole": "implementation proof",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-07.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-07.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-07.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-07.layout.json"
+    },
+    {
+      "outputSlide": 8,
+      "sourceSlide": 8,
+      "narrativeRole": "people and agent interfaces",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-08.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-08.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-08.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-08.layout.json"
+    },
+    {
+      "outputSlide": 9,
+      "sourceSlide": 9,
+      "narrativeRole": "competitive differentiation",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-09.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-09.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-09.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-09.layout.json"
+    },
+    {
+      "outputSlide": 10,
+      "sourceSlide": 10,
+      "narrativeRole": "roadmap",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-10.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-10.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-10.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-10.layout.json"
+    },
+    {
+      "outputSlide": 11,
+      "sourceSlide": 11,
+      "narrativeRole": "closing resolution",
+      "reuseMode": "duplicate-slide",
+      "editTargetCount": 1,
+      "previewPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-preview/starter-slide-11.png",
+      "previewRelativePath": "template-starter-preview/starter-slide-11.png",
+      "layoutPath": "/Users/mehdi/Documents/Google Deepmind/tmp/presentation_hackathon_en/template-starter-layout/starter-slide-11.layout.json",
+      "layoutRelativePath": "template-starter-layout/starter-slide-11.layout.json"
+    }
+  ]
+}

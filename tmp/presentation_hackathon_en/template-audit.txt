@@ -1,0 +1,32 @@
+Source deck: Local_Knowledge_Search_Hackathon.pptx
+Slide count: 11
+Narrative: problem -> user flow -> architecture -> retrieval -> privacy ->
+implementation evidence -> people/agents -> differentiation -> roadmap -> close.
+
+Visual system
+- 1280 x 720, white canvas, Helvetica Neue.
+- Black primary type, cool gray supporting type and panels.
+- Electric blue (#3D8DFF) is the sole accent.
+- One generated editorial image is used only on the cover.
+- Slides use flat editorial composition, thin rules, sparse rounded panels,
+  and one simple native-shape diagram where relationships matter.
+
+Typography and spacing
+- Deck title: 72 px.
+- Slide titles: 48–52 px.
+- Mid-level text: 24–38 px.
+- Body text: 21–24 px.
+- Standard content margins: approximately 42 px left/right.
+- Footer label and slide number are preserved unchanged.
+
+Structure
+- The source deck has one empty master and one empty Title Slide layout.
+- All visible content is slide-local and editable.
+- No empty structural placeholders are present.
+- One embedded raster image is preserved exactly.
+
+Insertion contract
+- Reuse every source slide 1:1.
+- Rewrite only mapped text and speaker-note elements.
+- Preserve all geometry, styles, connectors, panels, image placement, footers,
+  numbering, and slide order.

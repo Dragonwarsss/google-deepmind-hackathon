@@ -1,0 +1,387 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/b3jrcn",
+    "id": "b3jrcn",
+    "slide": 1,
+    "layoutId": "ff675f09-4c63-446a-9a86-78d14fee4d61",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "9fb1afba-a897-4e4a-a625-40da392e326d",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FAF9F6",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Helvetica Neue"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "ff675f09-4c63-446a-9a86-78d14fee4d61",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "9fb1afba-a897-4e4a-a625-40da392e326d",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "9fb1afba-a897-4e4a-a625-40da392e326d",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/t07itkf2",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "alt": "Illustration conceptuelle de documents locaux orbitant autour d’une recherche, sur un bureau contenu dans le Mac",
+      "contentType": "image/png",
+      "imageFit": "cover",
+      "imageMask": {
+        "geometry": "rect"
+      },
+      "asset": {
+        "assetId": "e4c696d9-d7b8-467d-acb7-c0a984372bf9",
+        "contentType": "image/png",
+        "byteLength": 1708880
+      }
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jqxgfypk",
+      "id": "2",
+      "name": "text-54-46",
+      "bbox": [
+        54,
+        46,
+        280,
+        28
+      ],
+      "geometry": "rect",
+      "text": "HACKATHON · 2026",
+      "textPreview": "HACKATHON · 2026",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 16,
+        "typeface": "Helvetica Neue",
+        "color": "#5E6472",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "HACKATHON · 2026"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "HACKATHON · 2026",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "typeface": "Helvetica Neue",
+            "color": "#5E6472",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "HACKATHON · 2026",
+              "fontSize": 16,
+              "typeface": "Helvetica Neue",
+              "color": "#5E6472",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ypofmt8z",
+      "id": "3",
+      "name": "cover-title",
+      "bbox": [
+        54,
+        164,
+        525,
+        292
+      ],
+      "geometry": "rect",
+      "text": "Local\nKnowledge\nSearch",
+      "textPreview": "Local | Knowledge | Search",
+      "resolvedFontSize": 72,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 72,
+        "typeface": "Helvetica Neue",
+        "color": "#0B0D12",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Local"
+          },
+          {
+            "index": 2,
+            "text": "Knowledge"
+          },
+          {
+            "index": 3,
+            "text": "Search"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Local",
+          "resolvedTextStyle": {
+            "fontSize": 72,
+            "typeface": "Helvetica Neue",
+            "color": "#0B0D12",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Local",
+              "fontSize": 72,
+              "typeface": "Helvetica Neue",
+              "color": "#0B0D12",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "Knowledge",
+          "resolvedTextStyle": {
+            "fontSize": 72,
+            "typeface": "Helvetica Neue",
+            "color": "#0B0D12",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Knowledge",
+              "fontSize": 72,
+              "typeface": "Helvetica Neue",
+              "color": "#0B0D12",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "Search",
+          "resolvedTextStyle": {
+            "fontSize": 72,
+            "typeface": "Helvetica Neue",
+            "color": "#0B0D12",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Search",
+              "fontSize": 72,
+              "typeface": "Helvetica Neue",
+              "color": "#0B0D12",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/twzyl87m",
+      "id": "4",
+      "name": "cover-subtitle",
+      "bbox": [
+        58,
+        500,
+        510,
+        88
+      ],
+      "geometry": "rect",
+      "text": "Toute votre connaissance, trouvable.\nRien ne quitte le Mac.",
+      "textPreview": "Toute votre connaissance, trouvable. | Rien ne quitte le Mac.",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 28,
+        "typeface": "Helvetica Neue",
+        "color": "#0B0D12",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Toute votre connaissance, trouvable."
+          },
+          {
+            "index": 2,
+            "text": "Rien ne quitte le Mac."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Toute votre connaissance, trouvable.",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "typeface": "Helvetica Neue",
+            "color": "#0B0D12",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Toute votre connaissance, trouvable.",
+              "fontSize": 28,
+              "typeface": "Helvetica Neue",
+              "color": "#0B0D12",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "Rien ne quitte le Mac.",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "typeface": "Helvetica Neue",
+            "color": "#0B0D12",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Rien ne quitte le Mac.",
+              "fontSize": 28,
+              "typeface": "Helvetica Neue",
+              "color": "#0B0D12",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/svqhs3q1",
+      "id": "5",
+      "name": "cover-accent",
+      "bbox": [
+        56,
+        616,
+        170,
+        0.01
+      ],
+      "geometry": "straightConnector1",
+      "lineColor": "#3D8DFF",
+      "lineWidth": 5
+    }
+  ],
+  "composeRuns": []
+}
